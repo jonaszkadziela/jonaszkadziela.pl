@@ -20,11 +20,11 @@ return Application::configure(basePath: dirname(__DIR__))
         commands: __DIR__ . '/../routes/console.php',
         health: '/up',
     )
-    ->withSchedule(function (Schedule $schedule) {
+    ->withSchedule(function (Schedule $schedule): void {
         $schedule->command('app:generate-sitemap')->daily();
         $schedule->command('telescope:prune --hours=168')->daily();
     })
-    ->withMiddleware(function (Middleware $middleware) {
+    ->withMiddleware(function (Middleware $middleware): void {
         $middleware->api([
             AddCspHeaders::class . ':' . ApiPolicy::class,
             SetSecurityHeaders::class,
@@ -39,7 +39,7 @@ return Application::configure(basePath: dirname(__DIR__))
             SetLanguage::class,
         ]);
     })
-    ->withExceptions(function (Exceptions $exceptions) {
+    ->withExceptions(function (Exceptions $exceptions): void {
         //
     })
     ->create();

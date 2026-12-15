@@ -1,9 +1,15 @@
 <?php
 
+use App\Providers\AppServiceProvider;
+use App\Providers\Filament\AdminPanelProvider;
+use App\Providers\RouteServiceProvider;
+use App\Providers\TelescopeServiceProvider;
+use Torann\GeoIP\GeoIPServiceProvider;
+
 return [
-    App\Providers\AppServiceProvider::class,
-    App\Providers\Filament\AdminPanelProvider::class,
-    App\Providers\RouteServiceProvider::class,
-    App\Providers\TelescopeServiceProvider::class,
-    Torann\GeoIP\GeoIPServiceProvider::class,
+    AppServiceProvider::class,
+    AdminPanelProvider::class,
+    RouteServiceProvider::class,
+    TelescopeServiceProvider::class,
+    GeoIPServiceProvider::class,
 ];
