@@ -16,7 +16,7 @@ I developed this website to highlight my expertise and provide a seamless way fo
 * Filament PHP
 
 ## Prerequisites:
-* Install and set up [Laravel Homestead](https://laravel.com/docs/11.x/homestead)
+* Install and set up [Laravel Homestead](https://laravel.com/php/docs/12.x/homestead)
 
 ## How to set up locally?
 1. Clone the repository
@@ -38,7 +38,7 @@ I developed this website to highlight my expertise and provide a seamless way fo
 1. Project should be running at [jonaszkadziela.test](http://jonaszkadziela.test)
 
 ## Development:
-* This project follows directory structure and standards defined in [Laravel documentation](https://laravel.com/docs/11.x/structure)
+* This project follows directory structure and standards defined in [Laravel documentation](https://laravel.com/php/docs/12.x/structure)
 * The following custom `npm` commands are available in this project:
     * `build`: Builds production project using Vite. Makes optimizations for production
     * `dev`: Starts a development server that serves the project at [jonaszkadziela.test](http://jonaszkadziela.test)
