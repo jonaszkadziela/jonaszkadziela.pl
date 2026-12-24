@@ -85,6 +85,13 @@
         "allow-plugins": {
             "pestphp/pest-plugin": true,
             "php-http/discovery": true
+        },
+        "policy": {
+            "advisories": {
+                "ignore-id": {
+                    "PKSA-fzw3-cjhk-3239": "The latest version of filament/actions locks it to a vulnerable version. Revisit this issue when a new version of filament/actions is released"
+                }
+            }
         }
     },
     "minimum-stability": "stable",
